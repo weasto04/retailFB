@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Online Retail Dashboard</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    :root {
+      --bg: #0f1115;
+      --panel: #1c2128;
+      --panel-alt: #232a33;
+      --text: #f5f7fa;
+      --accent: #3d82f6;
+      --accent-grad: linear-gradient(90deg,#2563eb,#3b82f6,#60a5fa);
+      --danger: #ef4444;
+      --warn: #f59e0b;
+      --success: #10b981;
+      --muted: #94a3b8;
+      font-family: system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; background: var(--bg); color: var(--text); }
+    header { padding: 1rem 1.25rem; background: var(--panel); border-bottom: 1px solid #2e3640; display:flex; align-items:center; justify-content:space-between; }
+    h1 { font-size: 1.15rem; margin:0; font-weight:600; letter-spacing:.5px; background: var(--accent-grad); -webkit-background-clip:text; color:transparent; }
+    main { display:flex; flex-wrap:wrap; gap:1rem; padding:1rem; }
+  .card { background: var(--panel); flex:1 1 420px; min-height:340px; border:1px solid #2a323c; border-radius:12px; padding:.6rem .75rem .9rem; position:relative; overflow:hidden; }
+  .card h2 { margin:.15rem 0 .55rem; font-size:.85rem; font-weight:600; letter-spacing:.5px; text-transform:uppercase; color:var(--muted); }
+  /* Constrain visuals so both fit on typical laptop screen without vertical scroll */
+  #revenueChart { width:100%; height:300px !important; }
+  /* Map uses width-driven aspect ratio to avoid vertical squish */
+  #map { width:100%; height:auto; aspect-ratio: 2 / 1; border-radius:8px; display:block; }
+  @media (max-width:1100px) { #revenueChart, #map { height:260px !important; } .card { min-height:300px; } }
+    .footer { padding:.75rem 1rem 2rem; text-align:center; font-size:.7rem; color:var(--muted); }
+    .meta { display:flex; gap:1rem; font-size:.75rem; color:var(--muted); }
+    .legend { position:absolute; bottom:.75rem; left:.75rem; background:rgba(28,33,40,.85); padding:.5rem .6rem; border-radius:6px; font-size:.65rem; line-height:1.1; backdrop-filter: blur(2px); }
+    .legend span { display:flex; align-items:center; gap:.35rem; margin:.2rem 0; }
+    .swatch { width:14px; height:14px; border-radius:3px; display:inline-block; }
+    a { color: var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .loading { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; background:#0f1115cc; font-size:.85rem; letter-spacing:.5px; }
+    @media (max-width:1100px) { .card { min-height:420px; } }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns"></script>
+  <script src="https://unpkg.com/topojson-client@3"></script>
+</head>
+<body>
+  <header>
+    <h1>Online Retail Dashboard</h1>
+    <div class="meta" id="meta"></div>
+  </header>
+  <main>
+    <section class="card" id="chartCard">
+      <h2>Running Revenue Over Time</h2>
+      <div class="loading" id="chartLoading">Loading...</div>
+      <canvas id="revenueChart" aria-label="Running Revenue Chart"></canvas>
+    </section>
+    <section class="card" id="mapCard">
+      <h2>Revenue by Country (Last 12 Months)</h2>
+      <div class="loading" id="mapLoading">Loading...</div>
+      <svg id="map" role="img" aria-label="Choropleth of revenue by country"></svg>
+      <div class="legend" id="legend"></div>
+    </section>
+  </main>
+  <div class="footer">Generated locally from online_retail.db · <span id="dataWindow"></span></div>
+  <script>
+    async function fetchData(){
+      const resp = await fetch('dashboard_data.json');
+      if(!resp.ok) throw new Error('Failed to load dashboard_data.json');
+      return resp.json();
+    }
+
+    function fmtCurrency(v, currency){
+      return new Intl.NumberFormat('en-GB',{style:'currency', currency, maximumFractionDigits:2}).format(v);
+    }
+
+    function buildChart(data){
+      const ctx = document.getElementById('revenueChart').getContext('2d');
+      const labels = data.timeSeries.map(d=> d.date);
+      const running = data.timeSeries.map(d=> d.running_total);
+      const daily = data.timeSeries.map(d=> d.revenue);
+      const gradient = ctx.createLinearGradient(0,0,0,400);
+      gradient.addColorStop(0,'rgba(59,130,246,0.5)');
+      gradient.addColorStop(1,'rgba(59,130,246,0)');
+
+      new Chart(ctx, {
+        type:'line',
+        data:{
+          labels,
+          datasets:[{
+            label:'Running Total',
+            data: running,
+            borderColor:'#3b82f6',
+            borderWidth:2,
+            tension:.15,
+            fill:true,
+            backgroundColor: gradient,
+            pointRadius:0,
+          },{
+            label:'Daily Revenue',
+            data: daily,
+            borderColor:'#10b981',
+            borderWidth:1,
+            borderDash:[4,4],
+            tension:.2,
+            pointRadius:0,
+            hidden:true
+          }]
+        },
+        options:{
+          interaction:{mode:'index', intersect:false},
+            maintainAspectRatio:false,
+            scales:{
+              x:{ type:'time', time:{unit:'month'}, ticks:{ color:'#94a3b8' }, grid:{color:'#1f2730'} },
+              y:{ ticks:{ color:'#94a3b8', callback:v=> fmtCurrency(v,data.currency) }, grid:{color:'#1f2730'} }
+            },
+            plugins:{
+              legend:{ labels:{ color:'#e2e8f0' } },
+              tooltip:{ callbacks:{ label: ctx => `${ctx.dataset.label}: ${fmtCurrency(ctx.parsed.y, data.currency)}` } }
+            }
+        }
+      });
+      document.getElementById('chartLoading').remove();
+    }
+
+  async function buildMap(data){
+      // Lightweight world map using pre-fetched topojson
+      const world = await fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json').then(r=>r.json());
+      const countries = topojson.feature(world, world.objects.countries);
+
+      // Map revenue per country name
+      const revenueMap = new Map(data.countrySalesLastYear.map(d=> [d.country.toLowerCase(), d.revenue]));
+      const values = data.countrySalesLastYear.map(d=> d.revenue);
+      const max = Math.max(...values, 1);
+
+  // Derive width from container and set height from aspect ratio to avoid squished projection
+  const width = document.getElementById('mapCard').clientWidth - 32;
+  // Use ~0.52 height/width ratio (Mercator cropped) with a minimum for small screens
+  const height = Math.max(230, Math.round(width * 0.52));
+  const svgEl = document.getElementById('map');
+  // Explicitly set intrinsic size so aspect-ratio works consistently across browsers
+  svgEl.style.height = height + 'px';
+  const svg = svgEl;
+  svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
+
+      // Simple Mercator projection (manual) – fallback minimal implementation
+      function project(lon, lat){
+        // Basic Mercator with manual scaling into our width/height box
+        const lambda = lon * Math.PI/180;
+        const phi = lat * Math.PI/180;
+        const x = (lambda + Math.PI) / (2*Math.PI) * width;
+        // Mercator Y normalized 0..1 then scaled to height
+        const mercY = (Math.PI - Math.log(Math.tan(Math.PI/4 + phi/2))) / (2*Math.PI); // 0..1 approx
+        const y = mercY * height;
+        return [x,y];
+      }
+
+      function pathFromPolygon(polygon){
+        return polygon.map(ring => 'M' + ring.map(([lon,lat])=> project(lon,lat).join(',')).join('L') + 'Z').join('');
+      }
+
+      // Color scale (blue ramp)
+      function color(v){
+        if(v == null) return '#2a323c';
+        const t = v/max; // 0..1
+        const c1 = [30,64,175]; // low
+        const c2 = [147,197,253]; // high
+        const mix = c1.map((c,i)=> Math.round(c + (c2[i]-c)*t));
+        return `rgb(${mix[0]},${mix[1]},${mix[2]})`;
+      }
+
+      for(const feature of countries.features){
+        const name = (feature.properties.name || '').toLowerCase();
+        const val = revenueMap.get(name);
+        const g = document.createElementNS('http://www.w3.org/2000/svg','path');
+        if(feature.geometry.type === 'Polygon'){
+          g.setAttribute('d', pathFromPolygon(feature.geometry.coordinates));
+        } else if(feature.geometry.type === 'MultiPolygon'){
+          g.setAttribute('d', feature.geometry.coordinates.map(poly=> pathFromPolygon(poly)).join(''));
+        }
+        g.setAttribute('fill', color(val));
+        g.setAttribute('stroke', '#0f1115');
+        g.setAttribute('stroke-width', '0.4');
+        g.setAttribute('data-name', feature.properties.name);
+        g.setAttribute('data-value', val || 0);
+        g.addEventListener('mouseenter', ev=>{
+          const target = ev.currentTarget;
+          target.setAttribute('stroke','#fff');
+          target.setAttribute('stroke-width','1');
+        });
+        g.addEventListener('mouseleave', ev=>{
+          const target = ev.currentTarget;
+          target.setAttribute('stroke','#0f1115');
+          target.setAttribute('stroke-width','0.4');
+        });
+        g.addEventListener('click', ev=>{
+          const n = ev.currentTarget.getAttribute('data-name');
+          const v = +ev.currentTarget.getAttribute('data-value');
+          alert(`${n}: ${fmtCurrency(v,data.currency)}`);
+        });
+        svg.appendChild(g);
+      }
+
+      // Legend
+      const legend = document.getElementById('legend');
+      legend.innerHTML = '<strong>Revenue</strong><br/>';
+      for(let i=0;i<=5;i++){
+        const v = max * i / 5;
+        const sw = document.createElement('span');
+        sw.innerHTML = `<i class="swatch" style="background:${color(v)}"></i>${fmtCurrency(v,data.currency)}`;
+        legend.appendChild(sw);
+      }
+      document.getElementById('mapLoading').remove();
+    }
+
+    (async function init(){
+      try {
+        const data = await fetchData();
+        document.getElementById('meta').textContent = `Data through ${data.lastDate}`;
+        document.getElementById('dataWindow').textContent = `Country window: ${data.lastYearStart} → ${data.lastDate}`;
+        buildChart(data);
+        buildMap(data);
+      } catch(e){
+        console.error(e);
+        document.getElementById('chartLoading').textContent = 'Error loading data';
+        document.getElementById('mapLoading').textContent = 'Error loading data';
+      }
+    })();
+  </script>
+</body>
+</html>

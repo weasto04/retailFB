@@ -1,0 +1,1683 @@
+{
+  "generated_at": "2025-09-18T17:12:04.380393Z",
+  "currency": "GBP",
+  "lastDate": "2011-12-09",
+  "lastYearStart": "2010-12-09",
+  "timeSeries": [
+    {
+      "date": "2010-12-01",
+      "revenue": 58635.56,
+      "running_total": 58635.56
+    },
+    {
+      "date": "2010-12-02",
+      "revenue": 46207.28,
+      "running_total": 104842.84
+    },
+    {
+      "date": "2010-12-03",
+      "revenue": 45620.46,
+      "running_total": 150463.3
+    },
+    {
+      "date": "2010-12-05",
+      "revenue": 31383.95,
+      "running_total": 181847.25
+    },
+    {
+      "date": "2010-12-06",
+      "revenue": 53860.18,
+      "running_total": 235707.43
+    },
+    {
+      "date": "2010-12-07",
+      "revenue": 45059.05,
+      "running_total": 280766.48
+    },
+    {
+      "date": "2010-12-08",
+      "revenue": 44189.840000000004,
+      "running_total": 324956.32
+    },
+    {
+      "date": "2010-12-09",
+      "revenue": 52532.13,
+      "running_total": 377488.45
+    },
+    {
+      "date": "2010-12-10",
+      "revenue": 57404.909999999996,
+      "running_total": 434893.36
+    },
+    {
+      "date": "2010-12-12",
+      "revenue": 17240.920000000002,
+      "running_total": 452134.27999999997
+    },
+    {
+      "date": "2010-12-13",
+      "revenue": 35379.34,
+      "running_total": 487513.62
+    },
+    {
+      "date": "2010-12-14",
+      "revenue": 42843.29,
+      "running_total": 530356.91
+    },
+    {
+      "date": "2010-12-15",
+      "revenue": 29443.69,
+      "running_total": 559800.6
+    },
+    {
+      "date": "2010-12-16",
+      "revenue": 48334.35,
+      "running_total": 608134.95
+    },
+    {
+      "date": "2010-12-17",
+      "revenue": 43534.19,
+      "running_total": 651669.1399999999
+    },
+    {
+      "date": "2010-12-19",
+      "revenue": 7517.31,
+      "running_total": 659186.45
+    },
+    {
+      "date": "2010-12-20",
+      "revenue": 24741.75,
+      "running_total": 683928.2
+    },
+    {
+      "date": "2010-12-21",
+      "revenue": 47097.94,
+      "running_total": 731026.1399999999
+    },
+    {
+      "date": "2010-12-22",
+      "revenue": 6134.570000000001,
+      "running_total": 737160.7099999998
+    },
+    {
+      "date": "2010-12-23",
+      "revenue": 11796.31,
+      "running_total": 748957.0199999999
+    },
+    {
+      "date": "2011-01-04",
+      "revenue": 14950.48,
+      "running_total": 763907.4999999999
+    },
+    {
+      "date": "2011-01-05",
+      "revenue": -1566.2299999999993,
+      "running_total": 762341.2699999999
+    },
+    {
+      "date": "2011-01-06",
+      "revenue": 37392.74,
+      "running_total": 799734.0099999999
+    },
+    {
+      "date": "2011-01-07",
+      "revenue": 27233.14,
+      "running_total": 826967.1499999999
+    },
+    {
+      "date": "2011-01-09",
+      "revenue": 15710.8,
+      "running_total": 842677.95
+    },
+    {
+      "date": "2011-01-10",
+      "revenue": 24191.64,
+      "running_total": 866869.59
+    },
+    {
+      "date": "2011-01-11",
+      "revenue": 67817.13,
+      "running_total": 934686.72
+    },
+    {
+      "date": "2011-01-12",
+      "revenue": 23958.78,
+      "running_total": 958645.5
+    },
+    {
+      "date": "2011-01-13",
+      "revenue": 20533.54,
+      "running_total": 979179.04
+    },
+    {
+      "date": "2011-01-14",
+      "revenue": 47377.26,
+      "running_total": 1026556.3
+    },
+    {
+      "date": "2011-01-16",
+      "revenue": 7116.61,
+      "running_total": 1033672.91
+    },
+    {
+      "date": "2011-01-17",
+      "revenue": 29256.0,
+      "running_total": 1062928.9100000001
+    },
+    {
+      "date": "2011-01-18",
+      "revenue": 18680.8,
+      "running_total": 1081609.7100000002
+    },
+    {
+      "date": "2011-01-19",
+      "revenue": 25585.81,
+      "running_total": 1107195.5200000003
+    },
+    {
+      "date": "2011-01-20",
+      "revenue": 17995.91,
+      "running_total": 1125191.4300000002
+    },
+    {
+      "date": "2011-01-21",
+      "revenue": 31978.44,
+      "running_total": 1157169.87
+    },
+    {
+      "date": "2011-01-23",
+      "revenue": 10285.95,
+      "running_total": 1167455.82
+    },
+    {
+      "date": "2011-01-24",
+      "revenue": 25555.62,
+      "running_total": 1193011.4400000002
+    },
+    {
+      "date": "2011-01-25",
+      "revenue": 27971.52,
+      "running_total": 1220982.9600000002
+    },
+    {
+      "date": "2011-01-26",
+      "revenue": 19493.32,
+      "running_total": 1240476.2800000003
+    },
+    {
+      "date": "2011-01-27",
+      "revenue": 21092.14,
+      "running_total": 1261568.4200000002
+    },
+    {
+      "date": "2011-01-28",
+      "revenue": 18567.77,
+      "running_total": 1280136.1900000002
+    },
+    {
+      "date": "2011-01-30",
+      "revenue": 6456.4400000000005,
+      "running_total": 1286592.6300000001
+    },
+    {
+      "date": "2011-01-31",
+      "revenue": 22364.65,
+      "running_total": 1308957.28
+    },
+    {
+      "date": "2011-02-01",
+      "revenue": 28433.22,
+      "running_total": 1337390.5
+    },
+    {
+      "date": "2011-02-02",
+      "revenue": 21048.45,
+      "running_total": 1358438.95
+    },
+    {
+      "date": "2011-02-03",
+      "revenue": 23344.58,
+      "running_total": 1381783.53
+    },
+    {
+      "date": "2011-02-04",
+      "revenue": 24994.17,
+      "running_total": 1406777.7
+    },
+    {
+      "date": "2011-02-06",
+      "revenue": 3457.11,
+      "running_total": 1410234.81
+    },
+    {
+      "date": "2011-02-07",
+      "revenue": 25525.99,
+      "running_total": 1435760.8
+    },
+    {
+      "date": "2011-02-08",
+      "revenue": 20728.14,
+      "running_total": 1456488.94
+    },
+    {
+      "date": "2011-02-09",
+      "revenue": 16692.58,
+      "running_total": 1473181.52
+    },
+    {
+      "date": "2011-02-10",
+      "revenue": 13427.54,
+      "running_total": 1486609.06
+    },
+    {
+      "date": "2011-02-11",
+      "revenue": 20387.28,
+      "running_total": 1506996.34
+    },
+    {
+      "date": "2011-02-13",
+      "revenue": 5535.4,
+      "running_total": 1512531.74
+    },
+    {
+      "date": "2011-02-14",
+      "revenue": 26222.03,
+      "running_total": 1538753.77
+    },
+    {
+      "date": "2011-02-15",
+      "revenue": 36842.58,
+      "running_total": 1575596.35
+    },
+    {
+      "date": "2011-02-16",
+      "revenue": 24730.81,
+      "running_total": 1600327.1600000001
+    },
+    {
+      "date": "2011-02-17",
+      "revenue": 26361.87,
+      "running_total": 1626689.0300000003
+    },
+    {
+      "date": "2011-02-18",
+      "revenue": 15928.4,
+      "running_total": 1642617.4300000002
+    },
+    {
+      "date": "2011-02-20",
+      "revenue": 9578.89,
+      "running_total": 1652196.32
+    },
+    {
+      "date": "2011-02-21",
+      "revenue": 23807.829999999998,
+      "running_total": 1676004.1500000001
+    },
+    {
+      "date": "2011-02-22",
+      "revenue": 32292.62,
+      "running_total": 1708296.7700000003
+    },
+    {
+      "date": "2011-02-23",
+      "revenue": 26792.76,
+      "running_total": 1735089.5300000003
+    },
+    {
+      "date": "2011-02-24",
+      "revenue": 22655.83,
+      "running_total": 1757745.3600000003
+    },
+    {
+      "date": "2011-02-25",
+      "revenue": 18029.84,
+      "running_total": 1775775.2000000004
+    },
+    {
+      "date": "2011-02-27",
+      "revenue": 9491.05,
+      "running_total": 1785266.2500000005
+    },
+    {
+      "date": "2011-02-28",
+      "revenue": 21753.68,
+      "running_total": 1807019.9300000004
+    },
+    {
+      "date": "2011-03-01",
+      "revenue": 25471.71,
+      "running_total": 1832491.6400000004
+    },
+    {
+      "date": "2011-03-02",
+      "revenue": 18296.45,
+      "running_total": 1850788.0900000003
+    },
+    {
+      "date": "2011-03-03",
+      "revenue": 35842.62,
+      "running_total": 1886630.7100000004
+    },
+    {
+      "date": "2011-03-04",
+      "revenue": 19474.87,
+      "running_total": 1906105.5800000005
+    },
+    {
+      "date": "2011-03-06",
+      "revenue": 9596.23,
+      "running_total": 1915701.8100000005
+    },
+    {
+      "date": "2011-03-07",
+      "revenue": 30525.58,
+      "running_total": 1946227.3900000006
+    },
+    {
+      "date": "2011-03-08",
+      "revenue": 25017.47,
+      "running_total": 1971244.8600000006
+    },
+    {
+      "date": "2011-03-09",
+      "revenue": 21907.12,
+      "running_total": 1993151.9800000007
+    },
+    {
+      "date": "2011-03-10",
+      "revenue": 25597.89,
+      "running_total": 2018749.8700000006
+    },
+    {
+      "date": "2011-03-11",
+      "revenue": 21995.28,
+      "running_total": 2040745.1500000006
+    },
+    {
+      "date": "2011-03-13",
+      "revenue": 4137.62,
+      "running_total": 2044882.7700000007
+    },
+    {
+      "date": "2011-03-14",
+      "revenue": 25864.59,
+      "running_total": 2070747.3600000008
+    },
+    {
+      "date": "2011-03-15",
+      "revenue": 20660.03,
+      "running_total": 2091407.3900000008
+    },
+    {
+      "date": "2011-03-16",
+      "revenue": 21182.64,
+      "running_total": 2112590.0300000007
+    },
+    {
+      "date": "2011-03-17",
+      "revenue": 38804.25,
+      "running_total": 2151394.2800000007
+    },
+    {
+      "date": "2011-03-18",
+      "revenue": 16770.46,
+      "running_total": 2168164.7400000007
+    },
+    {
+      "date": "2011-03-20",
+      "revenue": 21980.64,
+      "running_total": 2190145.380000001
+    },
+    {
+      "date": "2011-03-21",
+      "revenue": 16370.27,
+      "running_total": 2206515.650000001
+    },
+    {
+      "date": "2011-03-22",
+      "revenue": 31312.35,
+      "running_total": 2237828.000000001
+    },
+    {
+      "date": "2011-03-23",
+      "revenue": 24029.07,
+      "running_total": 2261857.0700000008
+    },
+    {
+      "date": "2011-03-24",
+      "revenue": 36562.1,
+      "running_total": 2298419.170000001
+    },
+    {
+      "date": "2011-03-25",
+      "revenue": 30656.03,
+      "running_total": 2329075.2000000007
+    },
+    {
+      "date": "2011-03-27",
+      "revenue": 8979.98,
+      "running_total": 2338055.1800000006
+    },
+    {
+      "date": "2011-03-28",
+      "revenue": 19207.03,
+      "running_total": 2357262.2100000004
+    },
+    {
+      "date": "2011-03-29",
+      "revenue": 70531.47,
+      "running_total": 2427793.6800000006
+    },
+    {
+      "date": "2011-03-30",
+      "revenue": 31489.25,
+      "running_total": 2459282.9300000006
+    },
+    {
+      "date": "2011-03-31",
+      "revenue": 31004.079999999998,
+      "running_total": 2490287.0100000007
+    },
+    {
+      "date": "2011-04-01",
+      "revenue": 24391.78,
+      "running_total": 2514678.7900000005
+    },
+    {
+      "date": "2011-04-03",
+      "revenue": 6878.1,
+      "running_total": 2521556.8900000006
+    },
+    {
+      "date": "2011-04-04",
+      "revenue": 25073.02,
+      "running_total": 2546629.9100000006
+    },
+    {
+      "date": "2011-04-05",
+      "revenue": 28353.829999999998,
+      "running_total": 2574983.7400000007
+    },
+    {
+      "date": "2011-04-06",
+      "revenue": 17279.35,
+      "running_total": 2592263.090000001
+    },
+    {
+      "date": "2011-04-07",
+      "revenue": 18229.0,
+      "running_total": 2610492.090000001
+    },
+    {
+      "date": "2011-04-08",
+      "revenue": 23299.14,
+      "running_total": 2633791.230000001
+    },
+    {
+      "date": "2011-04-10",
+      "revenue": 9363.88,
+      "running_total": 2643155.110000001
+    },
+    {
+      "date": "2011-04-11",
+      "revenue": 22110.31,
+      "running_total": 2665265.420000001
+    },
+    {
+      "date": "2011-04-12",
+      "revenue": 25124.25,
+      "running_total": 2690389.670000001
+    },
+    {
+      "date": "2011-04-13",
+      "revenue": 23898.2,
+      "running_total": 2714287.870000001
+    },
+    {
+      "date": "2011-04-14",
+      "revenue": 35295.58,
+      "running_total": 2749583.450000001
+    },
+    {
+      "date": "2011-04-15",
+      "revenue": 28327.131,
+      "running_total": 2777910.581000001
+    },
+    {
+      "date": "2011-04-17",
+      "revenue": 12704.3,
+      "running_total": 2790614.881000001
+    },
+    {
+      "date": "2011-04-18",
+      "revenue": 32185.61,
+      "running_total": 2822800.491000001
+    },
+    {
+      "date": "2011-04-19",
+      "revenue": 23837.65,
+      "running_total": 2846638.1410000008
+    },
+    {
+      "date": "2011-04-20",
+      "revenue": 28239.39,
+      "running_total": 2874877.531000001
+    },
+    {
+      "date": "2011-04-21",
+      "revenue": 31198.6,
+      "running_total": 2906076.131000001
+    },
+    {
+      "date": "2011-04-26",
+      "revenue": 30585.54,
+      "running_total": 2936661.671000001
+    },
+    {
+      "date": "2011-04-27",
+      "revenue": 25590.56,
+      "running_total": 2962252.231000001
+    },
+    {
+      "date": "2011-04-28",
+      "revenue": 21241.9,
+      "running_total": 2983494.131000001
+    },
+    {
+      "date": "2011-05-01",
+      "revenue": 6964.66,
+      "running_total": 2990458.791000001
+    },
+    {
+      "date": "2011-05-03",
+      "revenue": 19617.86,
+      "running_total": 3010076.651000001
+    },
+    {
+      "date": "2011-05-04",
+      "revenue": 27462.3,
+      "running_total": 3037538.951000001
+    },
+    {
+      "date": "2011-05-05",
+      "revenue": 28750.65,
+      "running_total": 3066289.6010000007
+    },
+    {
+      "date": "2011-05-06",
+      "revenue": 35714.58,
+      "running_total": 3102004.181000001
+    },
+    {
+      "date": "2011-05-08",
+      "revenue": 18808.920000000002,
+      "running_total": 3120813.1010000007
+    },
+    {
+      "date": "2011-05-09",
+      "revenue": 26060.43,
+      "running_total": 3146873.531000001
+    },
+    {
+      "date": "2011-05-10",
+      "revenue": 45564.12,
+      "running_total": 3192437.651000001
+    },
+    {
+      "date": "2011-05-11",
+      "revenue": 33240.36,
+      "running_total": 3225678.011000001
+    },
+    {
+      "date": "2011-05-12",
+      "revenue": 59911.97,
+      "running_total": 3285589.981000001
+    },
+    {
+      "date": "2011-05-13",
+      "revenue": 30744.07,
+      "running_total": 3316334.051000001
+    },
+    {
+      "date": "2011-05-15",
+      "revenue": 9924.28,
+      "running_total": 3326258.3310000007
+    },
+    {
+      "date": "2011-05-16",
+      "revenue": 25279.77,
+      "running_total": 3351538.1010000007
+    },
+    {
+      "date": "2011-05-17",
+      "revenue": 53603.83,
+      "running_total": 3405141.931000001
+    },
+    {
+      "date": "2011-05-18",
+      "revenue": 34337.29,
+      "running_total": 3439479.221000001
+    },
+    {
+      "date": "2011-05-19",
+      "revenue": 34348.75,
+      "running_total": 3473827.971000001
+    },
+    {
+      "date": "2011-05-20",
+      "revenue": 26256.52,
+      "running_total": 3500084.491000001
+    },
+    {
+      "date": "2011-05-22",
+      "revenue": 24205.37,
+      "running_total": 3524289.861000001
+    },
+    {
+      "date": "2011-05-23",
+      "revenue": 30739.55,
+      "running_total": 3555029.411000001
+    },
+    {
+      "date": "2011-05-24",
+      "revenue": 37028.909999999996,
+      "running_total": 3592058.321000001
+    },
+    {
+      "date": "2011-05-25",
+      "revenue": 24152.28,
+      "running_total": 3616210.6010000007
+    },
+    {
+      "date": "2011-05-26",
+      "revenue": 33208.59,
+      "running_total": 3649419.1910000006
+    },
+    {
+      "date": "2011-05-27",
+      "revenue": 28232.19,
+      "running_total": 3677651.3810000005
+    },
+    {
+      "date": "2011-05-29",
+      "revenue": 7208.3,
+      "running_total": 3684859.6810000003
+    },
+    {
+      "date": "2011-05-31",
+      "revenue": 21967.96,
+      "running_total": 3706827.6410000003
+    },
+    {
+      "date": "2011-06-01",
+      "revenue": 20191.2,
+      "running_total": 3727018.8410000005
+    },
+    {
+      "date": "2011-06-02",
+      "revenue": 32502.01,
+      "running_total": 3759520.8510000003
+    },
+    {
+      "date": "2011-06-03",
+      "revenue": 16751.0,
+      "running_total": 3776271.8510000003
+    },
+    {
+      "date": "2011-06-05",
+      "revenue": 25520.35,
+      "running_total": 3801792.2010000004
+    },
+    {
+      "date": "2011-06-06",
+      "revenue": 16791.39,
+      "running_total": 3818583.5910000005
+    },
+    {
+      "date": "2011-06-07",
+      "revenue": 37644.3,
+      "running_total": 3856227.8910000003
+    },
+    {
+      "date": "2011-06-08",
+      "revenue": 42940.91,
+      "running_total": 3899168.8010000004
+    },
+    {
+      "date": "2011-06-09",
+      "revenue": 45515.75,
+      "running_total": 3944684.5510000004
+    },
+    {
+      "date": "2011-06-10",
+      "revenue": 22540.66,
+      "running_total": 3967225.2110000006
+    },
+    {
+      "date": "2011-06-12",
+      "revenue": 12483.86,
+      "running_total": 3979709.0710000005
+    },
+    {
+      "date": "2011-06-13",
+      "revenue": 20372.93,
+      "running_total": 4000082.0010000006
+    },
+    {
+      "date": "2011-06-14",
+      "revenue": 40211.93,
+      "running_total": 4040293.931000001
+    },
+    {
+      "date": "2011-06-15",
+      "revenue": 46139.18,
+      "running_total": 4086433.111000001
+    },
+    {
+      "date": "2011-06-16",
+      "revenue": 34131.73,
+      "running_total": 4120564.841000001
+    },
+    {
+      "date": "2011-06-17",
+      "revenue": 20800.72,
+      "running_total": 4141365.561000001
+    },
+    {
+      "date": "2011-06-19",
+      "revenue": 22360.01,
+      "running_total": 4163725.571000001
+    },
+    {
+      "date": "2011-06-20",
+      "revenue": 33493.4,
+      "running_total": 4197218.971000001
+    },
+    {
+      "date": "2011-06-21",
+      "revenue": 22730.01,
+      "running_total": 4219948.981000001
+    },
+    {
+      "date": "2011-06-22",
+      "revenue": 21794.94,
+      "running_total": 4241743.921000001
+    },
+    {
+      "date": "2011-06-23",
+      "revenue": 24273.31,
+      "running_total": 4266017.231000001
+    },
+    {
+      "date": "2011-06-24",
+      "revenue": 8619.88,
+      "running_total": 4274637.1110000005
+    },
+    {
+      "date": "2011-06-26",
+      "revenue": 6175.17,
+      "running_total": 4280812.281
+    },
+    {
+      "date": "2011-06-27",
+      "revenue": 16823.86,
+      "running_total": 4297636.141000001
+    },
+    {
+      "date": "2011-06-28",
+      "revenue": 34704.64,
+      "running_total": 4332340.781
+    },
+    {
+      "date": "2011-06-29",
+      "revenue": 21775.43,
+      "running_total": 4354116.211
+    },
+    {
+      "date": "2011-06-30",
+      "revenue": 43834.55,
+      "running_total": 4397950.761
+    },
+    {
+      "date": "2011-07-01",
+      "revenue": 13171.82,
+      "running_total": 4411122.581
+    },
+    {
+      "date": "2011-07-03",
+      "revenue": 5977.14,
+      "running_total": 4417099.721
+    },
+    {
+      "date": "2011-07-04",
+      "revenue": 44154.75,
+      "running_total": 4461254.471
+    },
+    {
+      "date": "2011-07-05",
+      "revenue": 40334.97,
+      "running_total": 4501589.441
+    },
+    {
+      "date": "2011-07-06",
+      "revenue": 26279.58,
+      "running_total": 4527869.021
+    },
+    {
+      "date": "2011-07-07",
+      "revenue": 31357.72,
+      "running_total": 4559226.740999999
+    },
+    {
+      "date": "2011-07-08",
+      "revenue": 26840.079999999998,
+      "running_total": 4586066.8209999995
+    },
+    {
+      "date": "2011-07-10",
+      "revenue": 5692.07,
+      "running_total": 4591758.891
+    },
+    {
+      "date": "2011-07-11",
+      "revenue": 22429.53,
+      "running_total": 4614188.421
+    },
+    {
+      "date": "2011-07-12",
+      "revenue": 25892.04,
+      "running_total": 4640080.461
+    },
+    {
+      "date": "2011-07-13",
+      "revenue": 11612.05,
+      "running_total": 4651692.511
+    },
+    {
+      "date": "2011-07-14",
+      "revenue": 32575.96,
+      "running_total": 4684268.471
+    },
+    {
+      "date": "2011-07-15",
+      "revenue": 14478.93,
+      "running_total": 4698747.401
+    },
+    {
+      "date": "2011-07-17",
+      "revenue": 17174.66,
+      "running_total": 4715922.061
+    },
+    {
+      "date": "2011-07-18",
+      "revenue": 28443.27,
+      "running_total": 4744365.330999999
+    },
+    {
+      "date": "2011-07-19",
+      "revenue": 49316.78,
+      "running_total": 4793682.111
+    },
+    {
+      "date": "2011-07-20",
+      "revenue": 27305.41,
+      "running_total": 4820987.521
+    },
+    {
+      "date": "2011-07-21",
+      "revenue": 30957.07,
+      "running_total": 4851944.591
+    },
+    {
+      "date": "2011-07-22",
+      "revenue": 20015.23,
+      "running_total": 4871959.821
+    },
+    {
+      "date": "2011-07-24",
+      "revenue": 26476.2,
+      "running_total": 4898436.021000001
+    },
+    {
+      "date": "2011-07-25",
+      "revenue": 26687.65,
+      "running_total": 4925123.671000001
+    },
+    {
+      "date": "2011-07-26",
+      "revenue": 21271.301,
+      "running_total": 4946394.972000001
+    },
+    {
+      "date": "2011-07-27",
+      "revenue": 25568.45,
+      "running_total": 4971963.422000001
+    },
+    {
+      "date": "2011-07-28",
+      "revenue": 55706.88,
+      "running_total": 5027670.302000001
+    },
+    {
+      "date": "2011-07-29",
+      "revenue": 18094.21,
+      "running_total": 5045764.512000001
+    },
+    {
+      "date": "2011-07-31",
+      "revenue": 33486.36,
+      "running_total": 5079250.872000001
+    },
+    {
+      "date": "2011-08-01",
+      "revenue": 21362.84,
+      "running_total": 5100613.712000001
+    },
+    {
+      "date": "2011-08-02",
+      "revenue": 14947.27,
+      "running_total": 5115560.982000001
+    },
+    {
+      "date": "2011-08-03",
+      "revenue": 27075.02,
+      "running_total": 5142636.002
+    },
+    {
+      "date": "2011-08-04",
+      "revenue": 61028.65,
+      "running_total": 5203664.652000001
+    },
+    {
+      "date": "2011-08-05",
+      "revenue": 21298.3,
+      "running_total": 5224962.9520000005
+    },
+    {
+      "date": "2011-08-07",
+      "revenue": 7464.12,
+      "running_total": 5232427.072000001
+    },
+    {
+      "date": "2011-08-08",
+      "revenue": 19987.15,
+      "running_total": 5252414.222000001
+    },
+    {
+      "date": "2011-08-09",
+      "revenue": 26623.2,
+      "running_total": 5279037.422000001
+    },
+    {
+      "date": "2011-08-10",
+      "revenue": 27474.22,
+      "running_total": 5306511.642000001
+    },
+    {
+      "date": "2011-08-11",
+      "revenue": 72132.79,
+      "running_total": 5378644.432000001
+    },
+    {
+      "date": "2011-08-12",
+      "revenue": 10049.480000000001,
+      "running_total": 5388693.912000001
+    },
+    {
+      "date": "2011-08-14",
+      "revenue": 5150.18,
+      "running_total": 5393844.092000001
+    },
+    {
+      "date": "2011-08-15",
+      "revenue": 17205.54,
+      "running_total": 5411049.632000001
+    },
+    {
+      "date": "2011-08-16",
+      "revenue": 19103.71,
+      "running_total": 5430153.342000001
+    },
+    {
+      "date": "2011-08-17",
+      "revenue": 49392.22,
+      "running_total": 5479545.562000001
+    },
+    {
+      "date": "2011-08-18",
+      "revenue": 53225.67,
+      "running_total": 5532771.232000001
+    },
+    {
+      "date": "2011-08-19",
+      "revenue": 17248.54,
+      "running_total": 5550019.772000001
+    },
+    {
+      "date": "2011-08-21",
+      "revenue": 14549.21,
+      "running_total": 5564568.982000001
+    },
+    {
+      "date": "2011-08-22",
+      "revenue": 27978.41,
+      "running_total": 5592547.392000001
+    },
+    {
+      "date": "2011-08-23",
+      "revenue": 25756.3,
+      "running_total": 5618303.692000001
+    },
+    {
+      "date": "2011-08-24",
+      "revenue": 37074.9,
+      "running_total": 5655378.592000001
+    },
+    {
+      "date": "2011-08-25",
+      "revenue": 22458.88,
+      "running_total": 5677837.472000001
+    },
+    {
+      "date": "2011-08-26",
+      "revenue": 25550.23,
+      "running_total": 5703387.702000001
+    },
+    {
+      "date": "2011-08-28",
+      "revenue": 10784.78,
+      "running_total": 5714172.482000002
+    },
+    {
+      "date": "2011-08-30",
+      "revenue": 31640.9,
+      "running_total": 5745813.382000002
+    },
+    {
+      "date": "2011-08-31",
+      "revenue": 16118.0,
+      "running_total": 5761931.382000002
+    },
+    {
+      "date": "2011-09-01",
+      "revenue": 37296.6,
+      "running_total": 5799227.982000002
+    },
+    {
+      "date": "2011-09-02",
+      "revenue": 41745.07,
+      "running_total": 5840973.052000002
+    },
+    {
+      "date": "2011-09-04",
+      "revenue": 17018.49,
+      "running_total": 5857991.542000002
+    },
+    {
+      "date": "2011-09-05",
+      "revenue": 36844.04,
+      "running_total": 5894835.582000002
+    },
+    {
+      "date": "2011-09-06",
+      "revenue": 28052.62,
+      "running_total": 5922888.202000002
+    },
+    {
+      "date": "2011-09-07",
+      "revenue": 34125.65,
+      "running_total": 5957013.852000003
+    },
+    {
+      "date": "2011-09-08",
+      "revenue": 26708.0,
+      "running_total": 5983721.852000003
+    },
+    {
+      "date": "2011-09-09",
+      "revenue": 29317.69,
+      "running_total": 6013039.542000003
+    },
+    {
+      "date": "2011-09-11",
+      "revenue": 35465.47,
+      "running_total": 6048505.012000003
+    },
+    {
+      "date": "2011-09-12",
+      "revenue": 29039.31,
+      "running_total": 6077544.3220000025
+    },
+    {
+      "date": "2011-09-13",
+      "revenue": 54828.45,
+      "running_total": 6132372.772000003
+    },
+    {
+      "date": "2011-09-14",
+      "revenue": 23360.66,
+      "running_total": 6155733.432000003
+    },
+    {
+      "date": "2011-09-15",
+      "revenue": 62943.81,
+      "running_total": 6218677.242000002
+    },
+    {
+      "date": "2011-09-16",
+      "revenue": 25858.06,
+      "running_total": 6244535.302000002
+    },
+    {
+      "date": "2011-09-18",
+      "revenue": 15692.33,
+      "running_total": 6260227.632000002
+    },
+    {
+      "date": "2011-09-19",
+      "revenue": 46212.21,
+      "running_total": 6306439.842000002
+    },
+    {
+      "date": "2011-09-20",
+      "revenue": 109286.20999999999,
+      "running_total": 6415726.052000002
+    },
+    {
+      "date": "2011-09-21",
+      "revenue": 42944.07,
+      "running_total": 6458670.122000002
+    },
+    {
+      "date": "2011-09-22",
+      "revenue": 57076.83,
+      "running_total": 6515746.952000002
+    },
+    {
+      "date": "2011-09-23",
+      "revenue": 39426.48,
+      "running_total": 6555173.432000003
+    },
+    {
+      "date": "2011-09-25",
+      "revenue": 31210.921000000002,
+      "running_total": 6586384.353000003
+    },
+    {
+      "date": "2011-09-26",
+      "revenue": 28642.271,
+      "running_total": 6615026.624000003
+    },
+    {
+      "date": "2011-09-27",
+      "revenue": 35752.16,
+      "running_total": 6650778.784000003
+    },
+    {
+      "date": "2011-09-28",
+      "revenue": 43383.04,
+      "running_total": 6694161.824000003
+    },
+    {
+      "date": "2011-09-29",
+      "revenue": 43464.33,
+      "running_total": 6737626.154000003
+    },
+    {
+      "date": "2011-09-30",
+      "revenue": 43992.85,
+      "running_total": 6781619.0040000025
+    },
+    {
+      "date": "2011-10-02",
+      "revenue": 11623.58,
+      "running_total": 6793242.584000003
+    },
+    {
+      "date": "2011-10-03",
+      "revenue": 64214.78,
+      "running_total": 6857457.364000003
+    },
+    {
+      "date": "2011-10-04",
+      "revenue": 48240.84,
+      "running_total": 6905698.204000003
+    },
+    {
+      "date": "2011-10-05",
+      "revenue": 75244.43,
+      "running_total": 6980942.634000002
+    },
+    {
+      "date": "2011-10-06",
+      "revenue": 55306.28,
+      "running_total": 7036248.914000003
+    },
+    {
+      "date": "2011-10-07",
+      "revenue": 47538.02,
+      "running_total": 7083786.934000002
+    },
+    {
+      "date": "2011-10-09",
+      "revenue": 11922.24,
+      "running_total": 7095709.174000002
+    },
+    {
+      "date": "2011-10-10",
+      "revenue": 44265.89,
+      "running_total": 7139975.064000002
+    },
+    {
+      "date": "2011-10-11",
+      "revenue": 38267.75,
+      "running_total": 7178242.814000002
+    },
+    {
+      "date": "2011-10-12",
+      "revenue": 29302.85,
+      "running_total": 7207545.664000002
+    },
+    {
+      "date": "2011-10-13",
+      "revenue": 37067.17,
+      "running_total": 7244612.834000002
+    },
+    {
+      "date": "2011-10-14",
+      "revenue": 35225.54,
+      "running_total": 7279838.374000002
+    },
+    {
+      "date": "2011-10-16",
+      "revenue": 21605.44,
+      "running_total": 7301443.814000002
+    },
+    {
+      "date": "2011-10-17",
+      "revenue": 47064.14,
+      "running_total": 7348507.954000002
+    },
+    {
+      "date": "2011-10-18",
+      "revenue": 44637.840000000004,
+      "running_total": 7393145.794000002
+    },
+    {
+      "date": "2011-10-19",
+      "revenue": 36003.43,
+      "running_total": 7429149.224000001
+    },
+    {
+      "date": "2011-10-20",
+      "revenue": 60793.14,
+      "running_total": 7489942.364000001
+    },
+    {
+      "date": "2011-10-21",
+      "revenue": 62961.26,
+      "running_total": 7552903.624000001
+    },
+    {
+      "date": "2011-10-23",
+      "revenue": 12302.41,
+      "running_total": 7565206.034000001
+    },
+    {
+      "date": "2011-10-24",
+      "revenue": 38407.72,
+      "running_total": 7603613.754000001
+    },
+    {
+      "date": "2011-10-25",
+      "revenue": 40807.49,
+      "running_total": 7644421.244000001
+    },
+    {
+      "date": "2011-10-26",
+      "revenue": 37842.08,
+      "running_total": 7682263.324000001
+    },
+    {
+      "date": "2011-10-27",
+      "revenue": 47480.15,
+      "running_total": 7729743.474000001
+    },
+    {
+      "date": "2011-10-28",
+      "revenue": 39559.47,
+      "running_total": 7769302.944000001
+    },
+    {
+      "date": "2011-10-30",
+      "revenue": 34545.28,
+      "running_total": 7803848.224000001
+    },
+    {
+      "date": "2011-10-31",
+      "revenue": 48475.45,
+      "running_total": 7852323.6740000015
+    },
+    {
+      "date": "2011-11-01",
+      "revenue": 28741.55,
+      "running_total": 7881065.224000001
+    },
+    {
+      "date": "2011-11-02",
+      "revenue": 45239.06,
+      "running_total": 7926304.284000001
+    },
+    {
+      "date": "2011-11-03",
+      "revenue": 62816.55,
+      "running_total": 7989120.834000001
+    },
+    {
+      "date": "2011-11-04",
+      "revenue": 60081.76,
+      "running_total": 8049202.5940000005
+    },
+    {
+      "date": "2011-11-06",
+      "revenue": 42912.4,
+      "running_total": 8092114.994000001
+    },
+    {
+      "date": "2011-11-07",
+      "revenue": 70001.08,
+      "running_total": 8162116.074000001
+    },
+    {
+      "date": "2011-11-08",
+      "revenue": 56647.66,
+      "running_total": 8218763.734000001
+    },
+    {
+      "date": "2011-11-09",
+      "revenue": 62599.43,
+      "running_total": 8281363.164000001
+    },
+    {
+      "date": "2011-11-10",
+      "revenue": 68956.24,
+      "running_total": 8350319.404000001
+    },
+    {
+      "date": "2011-11-11",
+      "revenue": 54835.51,
+      "running_total": 8405154.914
+    },
+    {
+      "date": "2011-11-13",
+      "revenue": 33520.22,
+      "running_total": 8438675.134000001
+    },
+    {
+      "date": "2011-11-14",
+      "revenue": 112141.11,
+      "running_total": 8550816.244
+    },
+    {
+      "date": "2011-11-15",
+      "revenue": 60594.23,
+      "running_total": 8611410.474000001
+    },
+    {
+      "date": "2011-11-16",
+      "revenue": 64408.7,
+      "running_total": 8675819.174
+    },
+    {
+      "date": "2011-11-17",
+      "revenue": 60329.72,
+      "running_total": 8736148.894000001
+    },
+    {
+      "date": "2011-11-18",
+      "revenue": 48031.8,
+      "running_total": 8784180.694000002
+    },
+    {
+      "date": "2011-11-20",
+      "revenue": 34902.01,
+      "running_total": 8819082.704000002
+    },
+    {
+      "date": "2011-11-21",
+      "revenue": 48302.5,
+      "running_total": 8867385.204000002
+    },
+    {
+      "date": "2011-11-22",
+      "revenue": 62307.32,
+      "running_total": 8929692.524000002
+    },
+    {
+      "date": "2011-11-23",
+      "revenue": 78480.7,
+      "running_total": 9008173.224000001
+    },
+    {
+      "date": "2011-11-24",
+      "revenue": 48080.28,
+      "running_total": 9056253.504
+    },
+    {
+      "date": "2011-11-25",
+      "revenue": 50442.72,
+      "running_total": 9106696.224000001
+    },
+    {
+      "date": "2011-11-27",
+      "revenue": 20571.5,
+      "running_total": 9127267.724000001
+    },
+    {
+      "date": "2011-11-28",
+      "revenue": 55442.02,
+      "running_total": 9182709.744
+    },
+    {
+      "date": "2011-11-29",
+      "revenue": 72219.2,
+      "running_total": 9254928.944
+    },
+    {
+      "date": "2011-11-30",
+      "revenue": 59150.98,
+      "running_total": 9314079.924
+    },
+    {
+      "date": "2011-12-01",
+      "revenue": 51410.95,
+      "running_total": 9365490.874
+    },
+    {
+      "date": "2011-12-02",
+      "revenue": 57086.06,
+      "running_total": 9422576.934
+    },
+    {
+      "date": "2011-12-04",
+      "revenue": 24565.78,
+      "running_total": 9447142.714
+    },
+    {
+      "date": "2011-12-05",
+      "revenue": 57751.32,
+      "running_total": 9504894.034
+    },
+    {
+      "date": "2011-12-06",
+      "revenue": 54228.37,
+      "running_total": 9559122.404
+    },
+    {
+      "date": "2011-12-07",
+      "revenue": 75076.22,
+      "running_total": 9634198.624
+    },
+    {
+      "date": "2011-12-08",
+      "revenue": 81417.78,
+      "running_total": 9715616.404
+    },
+    {
+      "date": "2011-12-09",
+      "revenue": 32131.53,
+      "running_total": 9747747.933999998
+    }
+  ],
+  "countrySalesLastYear": [
+    {
+      "country": "United Kingdom",
+      "revenue": 7886818.154
+    },
+    {
+      "country": "Netherlands",
+      "revenue": 284468.94
+    },
+    {
+      "country": "EIRE",
+      "revenue": 258947.09
+    },
+    {
+      "country": "Germany",
+      "revenue": 217119.27
+    },
+    {
+      "country": "France",
+      "revenue": 192973.21
+    },
+    {
+      "country": "Australia",
+      "revenue": 136460.12
+    },
+    {
+      "country": "Switzerland",
+      "revenue": 56081.95
+    },
+    {
+      "country": "Spain",
+      "revenue": 54154.58
+    },
+    {
+      "country": "Belgium",
+      "revenue": 40564.86
+    },
+    {
+      "country": "Sweden",
+      "revenue": 36595.91
+    },
+    {
+      "country": "Japan",
+      "revenue": 35020.54
+    },
+    {
+      "country": "Norway",
+      "revenue": 31376.34
+    },
+    {
+      "country": "Portugal",
+      "revenue": 27956.53
+    },
+    {
+      "country": "Finland",
+      "revenue": 22326.74
+    },
+    {
+      "country": "Channel Islands",
+      "revenue": 20086.29
+    },
+    {
+      "country": "Denmark",
+      "revenue": 18768.14
+    },
+    {
+      "country": "Italy",
+      "revenue": 16479.71
+    },
+    {
+      "country": "Cyprus",
+      "revenue": 12946.29
+    },
+    {
+      "country": "Austria",
+      "revenue": 10154.32
+    },
+    {
+      "country": "Hong Kong",
+      "revenue": 10117.04
+    },
+    {
+      "country": "Singapore",
+      "revenue": 9120.39
+    },
+    {
+      "country": "Israel",
+      "revenue": 7907.82
+    },
+    {
+      "country": "Poland",
+      "revenue": 6964.98
+    },
+    {
+      "country": "Unspecified",
+      "revenue": 4749.79
+    },
+    {
+      "country": "Greece",
+      "revenue": 4710.52
+    },
+    {
+      "country": "Canada",
+      "revenue": 3666.38
+    },
+    {
+      "country": "Iceland",
+      "revenue": 3598.21
+    },
+    {
+      "country": "Malta",
+      "revenue": 2505.47
+    },
+    {
+      "country": "United Arab Emirates",
+      "revenue": 1902.28
+    },
+    {
+      "country": "USA",
+      "revenue": 1730.92
+    },
+    {
+      "country": "Lebanon",
+      "revenue": 1693.88
+    },
+    {
+      "country": "European Community",
+      "revenue": 1291.75
+    },
+    {
+      "country": "Brazil",
+      "revenue": 1143.6
+    },
+    {
+      "country": "RSA",
+      "revenue": 1002.3100000000001
+    },
+    {
+      "country": "Czech Republic",
+      "revenue": 707.72
+    },
+    {
+      "country": "Bahrain",
+      "revenue": 548.4
+    },
+    {
+      "country": "Saudi Arabia",
+      "revenue": 131.17
+    }
+  ]
+}
